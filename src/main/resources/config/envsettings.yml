@@ -1,0 +1,22 @@
+# Base URL under test
+baseUrl: "https://www.epexspot.com/en/market-results?market_area=GB&auction=&delivery_date=2025-12-10&underlying_year=&modality=Continuous&sub_modality=&technology=&data_mode=table&period=&production_period=&product=30"
+
+# Browser settings for Playwright
+browser:
+  name: "chrome"    # chromium | firefox | webkit
+  headless: false       # true for CI
+  slowMoMs: 0           # slow motion in milliseconds (e.g., 50 for demo runs)
+
+# Global default timeouts
+timeouts:
+  loadMs: 30000   # page navigation/load timeout
+  locatorMs: 5000      # locator/action timeout
+
+# CSV export settings
+csv:
+  outputDir: "./exports"     # relative or absolute folder
+  filePrefix: "table_export" # will be used to form the final  filePrefix: "table_export"
+
+#Log Settings
+logging:
+  level: "INFO"
